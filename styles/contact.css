@@ -1,0 +1,92 @@
+body{
+  background: url("../images/contact-background.png") no-repeat top center fixed;
+  height: 150vh;
+  width: 100vw;
+  background-size: cover;
+  position: relative;
+  overflow-x: hidden;
+}
+main{
+  padding: 1rem;
+}
+header{
+  background-color: #FBA300;
+}
+h2{
+  font-family: 'Parisienne', sans-serif;
+  font-weight: 400;
+  color: #F81000;
+  text-align: center;
+  width: 100%;
+  margin-top: -2rem;
+}
+.container{
+  width: 99%;
+  padding: 1rem;
+  display: flex;
+  left: 0;
+}
+.contact{
+  margin-left: -3rem;
+  padding: 1rem;
+  gap: 3rem;
+}
+.contact div{
+  gap: 2rem;
+}
+.contact input, textarea, textarea:focus textarea:active{
+background-color: #FBA300;
+border: none;
+height: 5rem;
+width: 28rem;
+padding: 1rem;
+color: white;
+font-size: 1.2rem;
+opacity: 0.6;
+}
+.contact label, .help-details p{
+  color: white;
+  font-size: 1.1rem;
+}
+textarea{
+  height: 10rem;
+}
+
+
+#contact-message:focus, #contact-message:active{
+background-color: #FBA300;
+}
+.submit-btn{
+  background-color:#C9102B ;
+  color: white;
+  height: 3rem;
+width: 7rem;
+border-radius: 1rem;
+  font-size: 1.2rem;
+  text-align: center;
+  border: none;
+}
+.customer-care{
+  padding: 1rem;
+  position: relative;
+}
+.help-details{
+  height: 15rem;
+  width: 50%;
+  margin: 3rem auto;
+  padding: 1rem;
+}
+
+.socials{
+    position: absolute;
+    bottom: 5rem;
+    right: 3rem;
+}
+ .help-details div img{
+  height: 2rem;
+  width: 2rem;
+ }
+.socials img{
+  height: 1.5rem;
+  width: 1.5rem;
+}
